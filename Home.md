@@ -11,13 +11,13 @@ KonashiのシールドとしてIoT Sensor Shield Uzukiを接続すれば、は�
 Konashiの詳細については、ユカイ工学が提供しているWebページ http://konashi.ux-xu.com/documents
 をご参照ください。
 
-Uzuki搭載センサ
+## Uzuki搭載センサ
 
 Uzukiに搭載されている各センサはI2Cを介してKonashiに接続され、Konashiのコマンドによって制御されます。センサはKonashiから供給される3V電源で動作します。
 
 ![](http://www.m-pression.com/image/image_gallery?uuid=f7a4d4d7-2fac-4a56-a5ae-67e1d4c1810c&groupId=10157&t=1410222911007)
 
-製品仕様
+## 製品仕様
 
 加速度センサ	　ADXL345（Analog Devices）
 温湿度センサ	　Si7013（Silicon Laboratories）
@@ -30,7 +30,7 @@ http://konashi.ux-xu.com/documents
 
 ![](http://www.m-pression.com/image/image_gallery?uuid=7e32359f-0c04-41d3-be08-83547a8033e3&groupId=10157&t=1408587495578)
 
-Objective-C / java scriptによるアプリケーション開発
+## Objective-C / java scriptによるアプリケーション開発
 
 ![](http://www.m-pression.com/image/image_gallery?uuid=8d26ee98-fdc9-4c27-9552-2163c12a755e&groupId=10157&t=1401928715289)
 
