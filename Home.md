@@ -34,3 +34,17 @@ http://konashi.ux-xu.com/documents
 
 ![](http://www.m-pression.com/image/image_gallery?uuid=8d26ee98-fdc9-4c27-9552-2163c12a755e&groupId=10157&t=1401928715289)
 
+※ユカイ工学HPより転載
+
+Supported devices (Konashi)
+
+シリーズ名	機種	使用OS
+iPhone	iPhone 4S, iPhone 5, iPhone 5S	iOS6.0〜
+(iOS6.1 以降推奨)
+iPad	iPad mini,
+iPad(第4世代 / 2012年11月モデル),
+iPad(第3世代 / 2012年3月モデル)	iOS6.0〜
+(iOS6.1 以降推奨)
+iPod touch	iPod touch(第5世代)
+(注) iPod touch(第４世代)には対応していません	iOS6.0〜
+(iOS6.1 以降推奨)
