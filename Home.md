@@ -1,4 +1,4 @@
-Welcome to the Uzuki0.2 wiki!
+Welcome to the Uzuki wiki!
 
 # Uzuki-
 # IoT Sensor Shield for Konashi & Arduino
